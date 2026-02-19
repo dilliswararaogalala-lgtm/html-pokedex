@@ -97,7 +97,7 @@ const convertToTitle = (name) => name[0].toUpperCase() + name.slice(1);
 const leftBar = (fileType) => {
   return `
      <div class="left-bar">
-     <a href="./index.html" id="all">All</a>
+     <a href="../index.html" id="all">All</a>
       ${
     types.map((type) => {
       if (type === "all") return "";
@@ -105,7 +105,7 @@ const leftBar = (fileType) => {
       const selector = `id="${type}" ` +
         (type === fileType ? `class="${fileType}" style="color:white;" ` : "");
 
-      return `<a href="./pages/${type}_pokemons.html" ${selector}>${
+      return `<a href="../pages/${type}_pokemons.html" ${selector}>${
         convertToTitle(type)
       }</a>`;
     }).join("\n")

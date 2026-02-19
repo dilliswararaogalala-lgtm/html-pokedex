@@ -1,4 +1,4 @@
-import { generatePokeInfo } from "./create_pokemon_info.js";
+import { generatePokeInfo } from "../create_pokemon_info.js";
 
 const types = [
   { name: "normal", url: "https://pokeapi.co/api/v2/type/1/" },
@@ -56,4 +56,4 @@ const writeGeneralPokemons = async (url) => {
 };
 
 await writePokemonsToJson(types);
-await writeGeneralPokemons("https://pokeapi.co/api/v2/pokemon?limit=1350")
+await writeGeneralPokemons("https://pokeapi.co/api/v2/pokemon?limit=1350");
