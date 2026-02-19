@@ -1,0 +1,189 @@
+#grass:hover {
+  background-color: mediumseagreen;
+  color: white;
+}
+
+#poison:hover {
+  background-color: mediumpurple;
+  color: white;
+}
+
+#fire:hover {
+  background-color: goldenrod;
+  color: white;
+}
+
+#flying:hover {
+  background-color: steelblue;
+  color: white;
+}
+
+#water:hover {
+  background-color: dodgerblue;
+  color: white;
+}
+
+#bug:hover {
+  background-color: brown;
+  color: white;
+}
+
+#normal:hover {
+  background-color: gray;
+  color: white;
+}
+
+#ground:hover {
+  background-color: peru;
+  color: white;
+}
+
+#fairy:hover {
+  background-color: hotpink;
+  color: white;
+}
+
+#fighting:hover {
+  background-color: crimson;
+  color: white;
+}
+
+#electric:hover {
+  background-color: hsl(51deg 73% 50%);
+  color: white;
+}
+
+#psychic:hover {
+  background-color: orange;
+  color: white;
+}
+
+#rock:hover {
+  background-color: dimgray;
+  color: white;
+}
+
+#ice:hover {
+  background-color: darkcyan;
+  color: white;
+}
+
+#dragon:hover {
+  background-color: mediumaquamarine;
+  color: white;
+}
+
+#ghost:hover {
+  background-color: black;
+  color: white;
+}
+
+#dark:hover {
+  background-color: slategray;
+  color: white;
+}
+
+#steel:hover {
+  background-color: steelblue;
+  color: white;
+}
+
+#all:hover {
+  background-color: dimgray;
+  color: white;
+}
+
+
+.grass-types {
+  background-color: mediumseagreen;
+  color: white;
+}
+
+.poison-types {
+  background-color: mediumpurple;
+  color: white;
+}
+
+.fire-types {
+  background-color: goldenrod;
+  color: white;
+}
+
+.flying-types {
+  background-color: steelblue;
+  color: white;
+}
+
+.water-types {
+  background-color: dodgerblue;
+  color: white;
+}
+
+.bug-types {
+  background-color: brown;
+  color: white;
+}
+
+.normal-types {
+  background-color: gray;
+  color: white;
+}
+
+.ground-types {
+  background-color: peru;
+  color: white;
+}
+
+.fairy-types {
+  background-color: hotpink;
+  color: white;
+}
+
+.fighting-types {
+  background-color: crimson;
+  color: white;
+}
+
+.electric-types {
+  background-color: hsl(51deg 73% 50%);
+  color: white;
+}
+
+.psychic-types {
+  background-color: orange;
+  color: white;
+}
+
+.rock-types {
+  background-color: dimgray;
+  color: white;
+}
+
+.ice-types {
+  background-color: darkcyan;
+  color: white;
+}
+
+.dragon-types {
+  background-color: mediumaquamarine;
+  color: white;
+}
+
+.ghost-types {
+  background-color: black;
+  color: white;
+}
+
+.dark-types {
+  background-color: slategray;
+  color: white;
+}
+
+.steel-types {
+  background-color: steelblue;
+  color: white;
+}
+
+.all-types {
+  background-color: dimgray;
+}
