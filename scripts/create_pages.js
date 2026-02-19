@@ -105,7 +105,7 @@ const leftBar = (fileType) => {
       const selector = `id="${type}" ` +
         (type === fileType ? `class="${fileType}" style="color:white;" ` : "");
 
-      return `<a href="../pages/${type}_pokemons.html" ${selector}>${
+      return `<a href="./${type}_pokemons.html" ${selector}>${
         convertToTitle(type)
       }</a>`;
     }).join("\n")
@@ -151,7 +151,7 @@ const createPage = async (type) => {
 const createHtmlFiles = async (types) => {
   for await (const type of types) {
     const content = await createPage(type);
-    await Deno.writeTextFile(`../pages/${type}_pokemons.html`, content, {
+    await Deno.writeTextFile(`./${type}_pokemons.html`, content, {
       create: true,
     });
   }
